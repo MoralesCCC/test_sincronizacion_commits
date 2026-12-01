@@ -1,3 +1,4 @@
 # test_sincronizacion_commits
-
- closed GR-E15
+cambio a la tarea
+ingreso prueba
+test
