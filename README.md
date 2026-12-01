@@ -1,3 +1,3 @@
 # test_sincronizacion_commits
 
-GR-E15
+ closed GR-E15
